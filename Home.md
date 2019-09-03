@@ -11,3 +11,13 @@ Currently supported blocks:
 * Image
 * List
 * Paragraph
+
+## Installation and usage
+First, install __wp-block-components__ from npm.
+```
+yarn add wp-block-components
+```
+Next, import the component into your app.
+```js
+import { CoreBlock } from 'wp-block-components';
+```
